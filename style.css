@@ -1,0 +1,48 @@
+body {
+    background-color: #000;
+    color: #ccc;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #fff;
+}
+
+.portrait {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.portrait img {
+    max-width: 60%; /* ปรับจาก 100% เป็น 60% เพื่อให้รูปเล็กลง */
+    height: auto;
+    border-radius: 8px;
+}
+
+.audio-player {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.audio-player button {
+    margin-top: 10px;
+    padding: 5px 15px;
+    cursor: pointer;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+
+.content p {
+    margin-bottom: 20px;
+}
